@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cos-web-4e932e9e.zappy5.app/sitemap.xml
